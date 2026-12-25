@@ -22,8 +22,10 @@ in
     ./cluster.nix
     # ./firewall.nix
     # ./ha-manager.nix
+    ./access-control.nix
     ./linstor.nix
     ./manager.nix
+    ./pci-mapping.nix
     ./qemu-server.nix
     ./rrdcached.nix
     ./vms.nix

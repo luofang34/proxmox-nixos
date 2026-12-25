@@ -26,6 +26,7 @@ in
   test-pve-linstor = runTest ./linstor.nix;
   test-pve-metrics = runTest ./metrics.nix;
   test-pve-novnc = runTest ./novnc.nix;
+  test-pve-pci-mapping = runTest ./pci-mapping.nix;
   test-pve-reboot = runTest ./reboot.nix;
   test-pve-vm = runTest ./vm.nix;
   test-pve-vncterm = runTest ./vncterm.nix;
